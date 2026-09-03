@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>End-of-Life</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="generator" content="HabariTLG Engine">
+		<style>
+			/*================================\\
+			//  HabariNet         STYLESHEET  \\
+			//  Copyright HabariTLG (c) 2026  \\
+			//  All Rights Reserved           \\
+			//================================*/
+			* {margin:0;padding:0;border:none}
+
+			/*=============*\
+			||  VARIABLES  ||
+			\*=============*/
+			body {
+				--font-size:   20px;
+				--font-family: "Segoe UI", Verdana, Arial, "sans-serif";
+				--header-text: #F0F0F0;
+			}
+			body[x-theme="dark"] {
+				--page-color:   #0F0F0F;
+				--text-color:   #F0F0F0;
+				--header-color: #520000;
+				--header-sel:   #350000;
+			}
+			body[x-theme="light"] {
+				--page-color:   #FFFFFF;
+				--text-color:   #000000;
+				--header-color: #820000;
+				--header-sel:   #550000;
+			}
+
+			/*==============*\
+			||  PAGE SETUP  ||
+			\*==============*/
+			html {
+				background-color: var(--header-color);
+			}
+			body {
+				background-color: var(--page-color);
+				color:            var(--text-color);
+				font-family:      var(--font-family);
+				font-size:        var(--font-size);
+				display:          flex;
+				flex-direction:   column;
+				min-height:       100vh;
+			}
+			img {
+				display:   block;
+				max-width: 100%;
+			}
+
+			/*===========================*\
+			||  HEADER, FOOTER, and NAV  ||
+			\*===========================*/
+			header {
+				background-color: var(--header-color);
+				color:            var(--header-text);
+				text-align:       center;
+			}
+			header div {
+				display: flex;
+			}
+			header img {
+				padding: 10px;
+				width:   100px;
+			}
+			header h1 {
+				flex-grow: 1;
+				margin:    auto;
+			}
+			footer {
+				background-color: var(--header-color);
+				color:            var(--header-text);
+				font-size:        16px;
+				margin-top:       auto;
+				padding:          1%;
+				text-align:       center;
+			}
+
+			/*================*\
+			||  MAIN CONTENT  ||
+			\*================*/
+			main {
+				padding: 20px;
+			}
+			main h1 {
+				padding-bottom: 10px;
+			}
+		</style>
+	</head>
+	<body x-theme="dark">
+		<header>
+			<div>
+				<img src="/logo.png">
+				<h1>HabariTLG</h1>
+			</div>
+		</header>
+		<main>
+			<h1>End-of-Life</h1>
+			<p>This service has reached its end-of-life. That means this service is no longer available.</p>
+		</main>
+		<footer>
+			<p>Copyright © HabariTLG 2017-2026<br>All Rights Reserved</p>
+		</footer>
+	</body>
+</html>
