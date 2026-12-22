@@ -8,7 +8,7 @@
 		<style>
 			/*================================\\
 			//  HabariNet         STYLESHEET  \\
-			//  Copyright HabariTLG (c) 2026  \\
+			//  Copyright HabariTLG (c) 2027  \\
 			//  All Rights Reserved           \\
 			//================================*/
 			* {margin:0;padding:0;border:none}
@@ -91,6 +91,16 @@
 			main h1 {
 				padding-bottom: 10px;
 			}
+			main .errorcode {
+				background-color: #820000;
+				border:             1px solid var(--header-text);
+				border-radius:      5px;
+				color:              white;
+				display:            inline-block;
+				font-size:          16px;
+				padding:            5px;
+				vertical-align:     center;
+			}
 		</style>
 	</head>
 	<body x-theme="dark">
@@ -101,11 +111,14 @@
 			</div>
 		</header>
 		<main>
-			<h1>End-of-Life</h1>
+			<h1>
+				<span class="errorcode">ERROR 410</span>
+				End-of-Life
+			</h1>
 			<p>This service has reached its end-of-life. That means this service is no longer available.</p>
 		</main>
 		<footer>
-			<p>Copyright © HabariTLG 2017-2026<br>All Rights Reserved</p>
+			<p>Copyright © HabariTLG 2017-2027<br>All Rights Reserved</p>
 		</footer>
 	</body>
 </html>
